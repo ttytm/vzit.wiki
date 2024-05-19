@@ -11,8 +11,9 @@ Pre-built binaries can be downloaded from the [release page](https://github.com/
 > Move or link the downloaded binary to an executable path for easy usage.
 >
 > ```sh
-> # E.g., a direct download of `vzit` to `/usr/local/bin/`
-> curl -Lo /usr/local/bin/vzit https://github.com/ttytm/vzit/releases/latest/download/vzit-linux-amd64
+> # E.g., a direct download of `vzit` to `~/.local/bin/`
+> curl -Lo ~/.local/bin/vzit https://github.com/ttytm/vzit/releases/latest/download/vzit-linux-amd64 && \
+> chmod +x ~/.local/bin/vzit
 > ```
 >
 > ```sh
